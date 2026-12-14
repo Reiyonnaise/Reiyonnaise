@@ -6,7 +6,7 @@ Computer Science and Engineering graduate from Guwahati, Assam, building full-st
 - Led a software team in a hackathon to design an augmented reality app on Northeast Indian culture, food, dress, and places
 - Led a team of three on academic projects in consecutive academic years
 - Email: [itskevinks@gmail.com](mailto:itskevinks@gmail.com)
-- LinkedIn: [add your LinkedIn URL here](https://www.linkedin.com/in/YOUR-LINKEDIN)
+- LinkedIn: [https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/kevin-kashung/))
 
 ---
 
